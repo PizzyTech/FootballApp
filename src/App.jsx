@@ -82,10 +82,23 @@ function App() {
               <h2>{team.intFormedYear}</h2>
             </div>
             <h3>{team.strTeam}</h3>
-            <p className='description'>{team.strDescriptionEN ? team.strDescriptionEN.length > 150
-      ? team.strDescriptionEN.slice(0, 150) + "..."
-      : team.strDescriptionEN
-    : "No description available."}</p>
+            <p className={`description ${team.showFull ? 'expanded' : ''}`}>
+  {team.strDescriptionEN || "No description available."}
+</p>
+{team.strDescriptionEN && (
+  <button
+    className="toggle-btn"
+    onClick={() =>
+      setTeams(teams.map(t =>
+        t.idTeam === team.idTeam ? { ...t, showFull: !t.showFull } : t
+      ))
+    }
+  >
+    {team.showFull ? "Show Less" : "Read More"}
+  </button>
+)}
+
+
             <div className='league'>
               <p>{team.strLeague}</p>
               </div>
