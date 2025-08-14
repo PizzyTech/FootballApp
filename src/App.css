@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  box-sizing: content-box;
+}
+
+
+.App {
+  text-align: center;
+  padding: 40px 20px;
+  
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+
+.teams-container {
+
+  flex-direction: column;
+  align-items: center;
+  display: flexbox;
+  margin-top: 30px;
+  box-sizing: border-box;
+  
+
+}
+
+.social-links {
+  position: absolute;
+
+  
+}
+.social-icon {
+  color: #f8fafc;
+  padding: 2px;
+  margin-top: 30px;
+}
+
+.social-icon:hover {
+  color: #38bdf8;
+}
+
+.formedyear {
+  
+  width: 75px;
+  margin-left: 175px;
+}
+
+.team-card {
+  background-color: #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  width: 90%;
+  max-width: 250px;
+  display: inline-block;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+
+}
+
+.team-card:hover {
+  transform: scale(1.02);
+}
+
+.team-card h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+
+.team-card p {
+  margin: 4px 0;
+  color: #cbd5e1;
+}
+
+.league {
+  padding-top: 5px;
+  font-weight: bold;
+  
+}
+
+.league p {
+  color: cadetblue;
+}
+
+.bottom {
+  padding-top: 20px;
+}
+
+.bottomstad{
+  width: 100px;
+  float: inline-start;
+  font-size: 10px;
+}
+
+.bottomstad p {
+  text-align: left;
+}
+.bottomcount {
+  width: 100px;
+  float: inline-end;
+  font-size: 10px;
+
+}
+.error {
+  margin-top: 20px;
+  color: #f87171;
+}
